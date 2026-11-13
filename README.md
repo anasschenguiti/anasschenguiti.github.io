@@ -2,7 +2,7 @@
 
 Portfolio personnel d'**Anass Chenguiti**, ingénieur en Ingénierie Informatique & Réseaux (EMSI, spécialité Développement Digital & Systèmes d'Information), Tanger, Maroc.
 
-Profil orienté **Full-Stack & DevOps**, **architectures microservices cloud-native**, **cybersécurité (SOC)** et **systèmes d'agents IA**. Disponible pour un stage PFE et des opportunités CDI.
+Profil orienté **Full-Stack & DevOps**, **architectures microservices cloud-native**, **cybersécurité (SOC)** et **systèmes d'agents IA**. Disponible pour un stage PFE (Hybride / Remote).
 
 **Site en ligne :** [anasschenguiti.github.io](https://anasschenguiti.github.io)
 

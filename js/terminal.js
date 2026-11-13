@@ -78,8 +78,8 @@
   <span class="text-emerald-400 font-semibold">Anass Chenguiti</span> — Ingénieur en Ingénierie Informatique & Réseaux (EMSI).
   <br><span class="text-sky-300 font-semibold">Spécialité :</span> Développement Digital & Systèmes d'Information.
   <br><span class="text-indigo-400 font-semibold">Profil :</span> Ingénieur Full-Stack & DevOps (Docker, CI/CD, Microservices, IA & Cybersécurité).
-  <br><span class="text-amber-300">Localisation :</span> Tanger, Maroc / Remote.
-  <br><span class="text-emerald-400 font-semibold">Statut :</span> Disponible pour Stage PFE & Opportunités CDI.
+  <br><span class="text-amber-300">Localisation :</span> Tanger, Maroc · Hybride / Remote.
+  <br><span class="text-emerald-400 font-semibold">Statut :</span> Disponible pour Stage PFE (Hybride / Remote).
 </div>
 `,
     skills: () => `
@@ -112,7 +112,7 @@
   <div>Email : <a href="mailto:anasschenguiti@gmail.com" class="text-sky-400 underline">anasschenguiti@gmail.com</a></div>
   <div>GitHub : <a href="https://github.com/anasschenguiti" target="_blank" class="text-indigo-400 underline">github.com/anasschenguiti</a></div>
   <div>LinkedIn : <a href="https://www.linkedin.com/in/anass-chenguiti/" target="_blank" class="text-indigo-400 underline">linkedin.com/in/anass-chenguiti</a></div>
-  <div>Localisation : Tanger, Maroc / Remote</div>
+  <div>Localisation : Tanger, Maroc · Hybride / Remote</div>
 </div>
 `,
     github: () => {

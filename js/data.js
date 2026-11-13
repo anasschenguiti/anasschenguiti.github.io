@@ -28,10 +28,10 @@ const portfolioData = {
     },
     status: {
       available: true,
-      fr: "Disponible pour Stage PFE & Opportunités CDI",
-      en: "Available for Graduation Internship & Full-time Roles"
+      fr: "Disponible pour Stage PFE (Hybride / Remote)",
+      en: "Available for Graduation Internship (Hybrid / Remote)"
     },
-    location: "Tanger, Maroc / Remote",
+    location: "Tanger, Maroc · Hybride / Remote",
     github: "https://github.com/anasschenguiti",
     linkedin: "https://www.linkedin.com/in/anass-chenguiti/",
     email: "anasschenguiti@gmail.com",
