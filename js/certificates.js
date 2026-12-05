@@ -116,7 +116,7 @@
 
   // --- CertificatesSection Component ---
   const CertificatesSection = {
-    render(filter = 'all') {
+    render(filter = currentCertFilter) {
       const container = document.getElementById('certificates-grid');
       const certs = getCertificates();
       if (!container || certs.length === 0) return;

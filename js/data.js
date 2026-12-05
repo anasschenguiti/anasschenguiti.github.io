@@ -736,6 +736,24 @@ const portfolioData = {
       link: "https://coursera.org/verify/JX7UQBCTCO0X",
       credentialId: "JX7UQBCTCO0X",
       category: "dev"
+    },
+    {
+      id: "cert-azure-cicd",
+      previewImage: "images/certificates/cert-azure-cicd.png",
+      title: {
+        fr: "Azure Pipelines : Automatisation CI/CD & Release Management",
+        en: "Azure Pipelines: CI/CD Automation and Release Management"
+      },
+      filePath: "certificats/Certificat azure CI-CD.pdf",
+      fileType: "pdf",
+      issuer: "LearnKartS (Coursera)",
+      date: {
+        fr: "05 Décembre 2026",
+        en: "December 5, 2026"
+      },
+      link: "https://coursera.org/verify/R7LIAXW9FP32",
+      credentialId: "R7LIAXW9FP32",
+      category: "cloud"
     }
   ],
   terminalCommands: {
