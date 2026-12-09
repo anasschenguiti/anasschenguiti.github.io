@@ -754,6 +754,96 @@ const portfolioData = {
       link: "https://coursera.org/verify/R7LIAXW9FP32",
       credentialId: "R7LIAXW9FP32",
       category: "cloud"
+    },
+    {
+      id: "cert-devops-fundamentals",
+      previewImage: "images/certificates/cert-devops-fundamentals.png",
+      title: {
+        fr: "Azure DevOps Fundamentals & Gestion de Projet Agile",
+        en: "Azure DevOps Fundamentals and Agile Project Management"
+      },
+      filePath: "certificats/Certifi DevOps Fundamentalscat.pdf",
+      fileType: "pdf",
+      issuer: "LearnKartS (Coursera)",
+      date: {
+        fr: "28 Novembre 2026",
+        en: "November 28, 2026"
+      },
+      link: "https://coursera.org/verify/B24FE4QH69XX",
+      credentialId: "B24FE4QH69XX",
+      category: "cloud"
+    },
+    {
+      id: "cert-repos-git-devops",
+      previewImage: "images/certificates/cert-repos-git-devops.png",
+      title: {
+        fr: "Azure Repos, Git & GitHub pour Ingénieurs DevOps",
+        en: "Azure Repos, Git, and GitHub for DevOps Engineers"
+      },
+      filePath: "certificats/Certificat Repos, Git, and GitHub for DevOps.pdf",
+      fileType: "pdf",
+      issuer: "LearnKartS (Coursera)",
+      date: {
+        fr: "30 Novembre 2026",
+        en: "November 30, 2026"
+      },
+      link: "https://coursera.org/verify/UUHNTEPROKTW",
+      credentialId: "UUHNTEPROKTW",
+      category: "cloud"
+    },
+    {
+      id: "cert-devops-security",
+      previewImage: "images/certificates/cert-devops-security.png",
+      title: {
+        fr: "Azure DevOps : Sécurité, Conformité & Gestion des Secrets",
+        en: "Azure DevOps Security, Compliance, and Secrets Management"
+      },
+      filePath: "certificats/Certificat devops security.pdf",
+      fileType: "pdf",
+      issuer: "LearnKartS (Coursera)",
+      date: {
+        fr: "05 Décembre 2026",
+        en: "December 5, 2026"
+      },
+      link: "https://coursera.org/verify/51EP8CENO3B9",
+      credentialId: "51EP8CENO3B9",
+      category: "cloud"
+    },
+    {
+      id: "cert-iac",
+      previewImage: "images/certificates/cert-iac.png",
+      title: {
+        fr: "Azure Artifacts, Infrastructure as Code & Automatisation",
+        en: "Azure Artifacts, Infrastructure as Code, Pipeline Automation"
+      },
+      filePath: "certificats/Certificate infrastructure as a code.pdf",
+      fileType: "pdf",
+      issuer: "LearnKartS (Coursera)",
+      date: {
+        fr: "05 Décembre 2026",
+        en: "December 5, 2026"
+      },
+      link: "https://coursera.org/verify/ZT3J2MOPB3CH",
+      credentialId: "ZT3J2MOPB3CH",
+      category: "cloud"
+    },
+    {
+      id: "cert-azure-aks-containers",
+      previewImage: "images/certificates/cert-azure-aks-containers.png",
+      title: {
+        fr: "Stratégies de Déploiement Azure, Conteneurs, AKS & Monitoring",
+        en: "Azure Deployment Strategies, Containers, AKS, and Monitoring"
+      },
+      filePath: "certificats/Coursera AQ5236MZC4NI.pdf",
+      fileType: "pdf",
+      issuer: "LearnKartS (Coursera)",
+      date: {
+        fr: "07 Décembre 2026",
+        en: "December 7, 2026"
+      },
+      link: "https://coursera.org/verify/AQ5236MZC4NI",
+      credentialId: "AQ5236MZC4NI",
+      category: "cloud"
     }
   ],
   terminalCommands: {
