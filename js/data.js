@@ -36,7 +36,7 @@ const portfolioData = {
     linkedin: "https://www.linkedin.com/in/anass-chenguiti/",
     email: "anasschenguiti@gmail.com",
     stats: [
-      { value: "14+", label: { fr: "Projets GitHub", en: "GitHub Repositories" } },
+      { value: "15+", label: { fr: "Projets GitHub", en: "GitHub Repositories" } },
       { value: "5+", label: { fr: "Domaines d'expertise", en: "Domains Mastered" } },
       { value: "100%", label: { fr: "Conteneurisé & Testé", en: "Containerized & Tested" } },
       { value: "2026", label: { fr: "Promotion EMSI", en: "EMSI Class" } }
@@ -121,6 +121,30 @@ const portfolioData = {
   ],
 
   projects: [
+    {
+      id: "cloudoptima-agentic",
+      category: "ai",
+      title: {
+        fr: "CloudOptima Agentic - FinOps Multi-Cloud & Agents IA",
+        en: "CloudOptima Agentic - Event-Driven FinOps & AI Agents"
+      },
+      description: {
+        fr: "Plateforme FinOps multi-cloud (AWS / Azure) en microservices Spring Cloud pilotée par événements (Kafka, RabbitMQ), détection d'anomalies ML et comité d'agents IA (Gemini).",
+        en: "Event-driven multi-cloud FinOps platform (AWS / Azure) built with Spring Cloud microservices, Kafka/RabbitMQ, ML anomaly detection, and a Google Gemini AI agent committee."
+      },
+      longDescription: {
+        fr: "Plateforme FinOps complète en Java 17 / Spring Boot & Spring Cloud (Eureka, API Gateway) avec frontend Angular 18. Collecte et normalisation idempotente (SHA-256) des coûts AWS/Azure, imputation par centre de coûts, détection d'anomalies ML (Isolation Forest / VAE) et prévisions (GBM-LSTM), puis délibération d'un comité d'agents Google Gemini signée HMAC-SHA256 avec validation humaine (Human-in-the-Loop) via RabbitMQ et journal d'audit immuable.",
+        en: "End-to-end FinOps platform built on Java 17 / Spring Boot & Spring Cloud (Eureka, API Gateway) with an Angular 18 console. Features idempotent AWS/Azure cost ingestion, smart team cost allocation, ML anomaly detection (Isolation Forest / VAE) & forecasting (GBM-LSTM), and a Google Gemini multi-agent committee with HMAC-SHA256 consensus, Human-in-the-Loop RabbitMQ approval, and immutable audit logs."
+      },
+      tags: ["Spring Cloud", "AI Agents (Gemini)", "Kafka & RabbitMQ", "Angular 18", "PostgreSQL", "FinOps"],
+      featured: true,
+      metrics: "FinOps Multi-Cloud • Comité Agents IA",
+      github: "https://github.com/anasschenguiti/CloudOptima-Agentic",
+      demo: null,
+      icon: "cloud",
+      image: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80",
+      accentColor: "#FFB020"
+    },
     {
       id: "trucker-fleet-logistics",
       category: "enterprise",
@@ -850,9 +874,9 @@ const portfolioData = {
     help: "Commandes disponibles: whoami, experience, skills, projects, education, contact, github, clear",
     whoami: "Anass Chenguiti - Ingénieur en Ingénierie Informatique & Réseaux, spécialité Développement Digital & Systèmes d'Information (EMSI). Développeur Full-Stack & DevOps passionné par le Cloud, la Cybersécurité et l'IA.",
     experience: "4 Expériences professionnelles & stages: IKSATECH Digital Services (Tanger, 2026), Techium Sarl (Tétouan, 2025), Lwilaye Laayoune (2024), Lwilaye Laayoune (2023)",
-    repos: "14 Repos GitHub: Trucker, -agent-ia-commercial, odoo-cabinet-medical, soc-intrusion-detector, healthcare-ai-starter, certiflow, LogSandbox, mhealth-app, hotel-management-system, School-Management-System, digital-library-management-system, personal-finance-manager, smarter-quiz-platform, eduflex",
+    repos: "15 Repos GitHub: CloudOptima-Agentic, Trucker, -agent-ia-commercial, odoo-cabinet-medical, soc-intrusion-detector, healthcare-ai-starter, certiflow, LogSandbox, mhealth-app, hotel-management-system, School-Management-System, digital-library-management-system, personal-finance-manager, smarter-quiz-platform, eduflex",
     skills: "Full-Stack: Spring Boot, React, Node.js, Python, Flutter | DevOps: Docker, CI/CD, Linux, K8s | Systèmes: Odoo 19, Trucker Fleet | Sécurité: SOC, Détection d'intrusions, LogSandbox | IA: Agents IA, PyTorch",
-    projects: "14 projets réels disponibles avec photos et liens GitHub directs sur les cartes ci-dessus !",
+    projects: "15 projets réels disponibles avec photos et liens GitHub directs sur les cartes ci-dessus !",
     contact: "Email: anasschenguiti@gmail.com | LinkedIn: https://www.linkedin.com/in/anass-chenguiti/ | GitHub: github.com/anasschenguiti",
     education: "EMSI - Diplôme d'Ingénieur d'État en Ingénierie Informatique & Réseaux (Spécialité Développement Digital & Systèmes d'Information, 2021-2026)",
     github: "Profil GitHub: https://github.com/anasschenguiti"
