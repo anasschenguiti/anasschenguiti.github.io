@@ -142,7 +142,7 @@ const portfolioData = {
       github: "https://github.com/anasschenguiti/CloudOptima-Agentic",
       demo: null,
       icon: "cloud",
-      image: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80",
+      image: "images/projects/cloudoptima-agentic.jpg",
       accentColor: "#FFB020"
     },
     {
